@@ -1,7 +1,7 @@
 # Evaluacion Kafka + Spark: Bicing Barcelona
 
 Estudiante: Juan Chavez
-Dashboard: https://datastudio.google.com/reporting/3010fc49-2084-4df5-8f9f-be9392b404cd
+Dashboard: [https://datastudio.google.com/reporting/3010fc49-2084-4df5-8f9f-be9392b404cd](https://datastudio.google.com/reporting/3010fc49-2084-4df5-8f9f-be9392b404cd)
 
 Fuente: Citybikes Bicing, https://api.citybik.es/gbfs/2/bicing/station_status.json
 Kafka: topic bicing_station_status; 3 particiones; factor de replicacion 1; clave del mensaje station_id.
